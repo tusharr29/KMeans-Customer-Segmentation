@@ -105,6 +105,8 @@ The project includes:
 
 The project is deployed using Streamlit.
 
+**Live Application:** [Customer Segmentation Dashboard](https://kmeans-customer-segmentation-u.streamlit.app/)
+
 Dashboard features:
 - Interactive customer segmentation.
 - Adjustable number of clusters.
@@ -113,8 +115,6 @@ Dashboard features:
 - Elbow Method visualization.
 - Customer segment insights.
 - Downloadable clustering results.
-
-**Live Application:** [Add your Streamlit deployment URL here]
 
 ## Project Structure
 
